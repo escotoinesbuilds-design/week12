@@ -17,7 +17,7 @@ export const pricingPlans = [
   },
   {
     id: "clinic-essentials",
-    name: "Clinic Essentials",
+    name: "Clinic Starter",
     priceMxn: 699,
     description: "Precio propuesto para clínicas de hasta 3 profesionales.",
     doctorLimit: 3,

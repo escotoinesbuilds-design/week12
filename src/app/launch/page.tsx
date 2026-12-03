@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import SiteNavigation from "@/components/site-navigation";
 import styles from "./launch.module.css";
 
 export const metadata: Metadata = {
@@ -101,10 +102,7 @@ export default function LaunchPage() {
           </span>
           <span>RutaSalud</span>
         </Link>
-        <nav className={styles.navigation} aria-label="Navegación de RutaSalud">
-          <a href="#como-funciona">Cómo funciona</a>
-          <a href="#piezas">Guías para compartir</a>
-        </nav>
+        <SiteNavigation />
       </header>
 
       <main id="contenido">
@@ -272,15 +270,37 @@ export default function LaunchPage() {
           </div>
         </section>
 
-        <section className={styles.finalCta} aria-labelledby="next-title">
+        <section
+          className={styles.finalCta}
+          id="participacion"
+          aria-labelledby="next-title"
+        >
           <div>
-            <p className={styles.eyebrow}>Sin registro ni formulario</p>
-            <h2 id="next-title">Prueba la comparación con perfiles de muestra.</h2>
+            <p className={styles.eyebrow}>Participación voluntaria</p>
+            <h2 id="next-title">¿Te interesa RutaSalud?</h2>
             <p>
-              No ingreses información médica. Los perfiles son simulados; no
-              hay contacto con clínicas ni confirmación de citas.
+              Completa y envía el formulario oficial para registrar tu interés.
+              Abrir el formulario por sí solo no completa el registro.
+            </p>
+            <p>
+              Participar es voluntario. No compartas información médica ni
+              información personal sensible en el formulario.
+            </p>
+            <p>
+              El formulario externo solicita correo electrónico y si
+              participas como cliente o clínica; también permite elegir si
+              quieres recibir actualizaciones. Revisa esas preguntas antes de
+              enviarlo.
             </p>
           </div>
+          <a
+            className={styles.primaryAction}
+            href="https://docs.google.com/forms/d/e/1FAIpQLSe3SR5IYpeu3amhz7rWwOK4-Aju2pKiN46SEqfgamGZCEkHAQ/viewform?usp=sharing&ouid=102680076649135109838"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Me interesa RutaSalud
+          </a>
           <Link className={styles.primaryAction} href="/#preferences-title">
             Ir a comparar opciones
           </Link>

@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import SiteNavigation from "@/components/site-navigation";
 import {
   calculatePricing,
   defaultPricingAssumptions,
@@ -172,12 +173,7 @@ export default function PricingCalculator() {
           </span>
           <span>RutaSalud</span>
         </Link>
-        <nav className={styles.navigation} aria-label="Navegación principal">
-          <Link href="/">Buscar doctores</Link>
-          <Link href="/pricing" aria-current="page">
-            Precios para clínicas
-          </Link>
-        </nav>
+        <SiteNavigation />
       </header>
 
       <main className={styles.main}>

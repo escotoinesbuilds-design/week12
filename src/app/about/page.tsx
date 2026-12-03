@@ -1,11 +1,12 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import SiteNavigation from "@/components/site-navigation";
 import styles from "./about.module.css";
 
 export const metadata: Metadata = {
   title: "Nuestra defensa | RutaSalud",
   description:
-    "Necesidad, producto, feedback, hipótesis comerciales y próximos pasos de RutaSalud.",
+    "Posicionamiento, evidencia, hoja de ruta propuesta y límites de RutaSalud.",
 };
 
 const comparisonCriteria = [
@@ -30,16 +31,14 @@ export default function AboutPage() {
           </span>
           <span>RutaSalud</span>
         </Link>
-        <nav className="site-navigation" aria-label="Navegación principal">
-          <Link href="/">Comparar opciones</Link>
-          <Link href="/launch">Conoce RutaSalud</Link>
-          <Link href="/pricing">Precios para clínicas</Link>
-        </nav>
+        <SiteNavigation />
       </header>
 
       <main className={styles.main} id="contenido">
         <div className={styles.intro}>
-          <p className={styles.eyebrow}>Defensa de producto · Semana 16</p>
+          <p className={styles.eyebrow}>
+            Defensa de producto · actualización Semana 17
+          </p>
           <h1>Confianza antes que promesas</h1>
           <p className={styles.lead}>
             Qué problema abordamos, qué hace la demostración, qué evidencia
@@ -129,22 +128,21 @@ export default function AboutPage() {
             <div className={styles.evidenceGrid}>
               <article className={styles.evidenceCard}>
                 <p className={styles.evidenceLabel}>Feedback de personas</p>
-                <h3>Seis personas reportadas</h3>
+                <h3>Recuento de Semana 13 por reconciliar</h3>
                 <p>
-                  En feedback previo se mencionó confusión sobre alternativas,
-                  qué hacer sin una coincidencia total y cómo continuar hacia
-                  una cita. Una persona que regresó pidió filtrar por
-                  especialidad.
+                  El Week 17 Brief informa cinco sesiones; el registro previo
+                  enumera seis personas y tres desconocidas para el equipo. No
+                  hay notas por sesión para conciliar esos recuentos. Una
+                  persona regresó después; no es una persona nueva.
                 </p>
                 <p className={styles.evidenceLimit}>
-                  Reportes suministrados por el equipo; faltan fechas y notas
-                  observacionales completas. No demuestran mejoras ni
-                  prevalencia.
+                  Los reportes son suministrados por el equipo. No hay
+                  observaciones independientes completas ni base para sumar
+                  los grupos de Semana 13 y Semana 15.
                 </p>
                 <p>
-                  En Semana 15, cinco participantes reportaron completar la
-                  tarea y reconocer la simulación; son autorreportes, no
-                  observación independiente.
+                  Cinco personas anónimas de Semana 15 reportaron completar una
+                  tarea; su traslape con grupos anteriores es desconocido.
                 </p>
               </article>
               <article className={styles.evidenceCard}>
@@ -167,6 +165,13 @@ export default function AboutPage() {
                 </p>
               </article>
             </div>
+            <div className={styles.note}>
+              <strong>Hipótesis 10:1, no resultado:</strong> existe una
+              aspiración de reducir fricción, pero no hay una definición
+              operativa, línea base, tiempos observados ni resultado 10×
+              medido. No afirmamos que RutaSalud reduzca el tiempo de búsqueda
+              o mejore resultados reales.
+            </div>
           </section>
 
           <section className={styles.slide} aria-labelledby="price-title">
@@ -177,7 +182,7 @@ export default function AboutPage() {
               <div>
                 <p className={styles.slideLabel}>Precio · hipótesis no validadas</p>
                 <h2 className={styles.slideTitle} id="price-title">
-                  Acceso gratuito para pacientes; valor por validar con clínicas.
+                  Pacientes gratis; valor inicial por validar con clínicas pequeñas.
                 </h2>
               </div>
             </div>
@@ -188,12 +193,12 @@ export default function AboutPage() {
                 <span>Acceso a la comparación</span>
               </div>
               <div className={styles.priceCard}>
-                <p>Suscripción propuesta</p>
+                <p>Starter · clínicas</p>
                 <strong>$699</strong>
                 <span>MXN por mes</span>
               </div>
               <div className={styles.priceCard}>
-                <p>Suscripción propuesta</p>
+                <p>Advanced · clínicas</p>
                 <strong>$1,299</strong>
                 <span>MXN por mes</span>
               </div>
@@ -219,12 +224,37 @@ export default function AboutPage() {
               </div>
             </div>
             <p className={styles.bodyCopy}>
-              Antes de escalar, validar quién paga, qué trabajo recurrente
-              resuelve cada plan, los costos de soporte e incorporación y si el
-              valor se mantiene después de la prueba gratuita. La fiabilidad de
-              la información y la privacidad del paciente siguen siendo
-              condiciones, no variables de precio.
+              La visión de RutaSalud es reducir incertidumbre con coincidencias
+              explicables; el ahorro de tiempo y la efectividad real siguen sin
+              probarse. Los perfiles actuales son sintéticos: todavía no hay
+              verificación híbrida, disponibilidad confirmada ni reseñas
+              verificadas.
             </p>
+            <div className={styles.roadmap}>
+              <h3>V2 · propuestas, no funciones disponibles</h3>
+              <ol>
+                <li>
+                  Verificación híbrida de credenciales, precios y
+                  disponibilidad con fuente y fecha de actualización.
+                </li>
+                <li>
+                  Mejor coincidencia de preferencias y disponibilidad de citas
+                  confirmada, para reducir resultados irrelevantes y dudas
+                  sobre el siguiente paso.
+                </li>
+                <li>
+                  Reseñas verificadas de pacientes vinculadas a evidencia de
+                  asistencia.
+                </li>
+              </ol>
+            </div>
+            <div className={styles.note}>
+              <strong>Próxima prueba propuesta:</strong> determinar si diez
+              clínicas pequeñas mexicanas pueden mantener credenciales, precios
+              y disponibilidad precisos con verificación híbrida. Medir por
+              separado el costo de verificación y la disposición a pagar. La
+              prueba aún no se ha realizado.
+            </div>
             <div className={styles.privacyRisk}>
               <strong>Riesgo de privacidad pendiente</strong>
               <p>
@@ -237,10 +267,11 @@ export default function AboutPage() {
               </p>
             </div>
             <p className={styles.shadowClause}>
-              Cláusula sombra: la presión financiera nunca justifica favorecer
-              en rankings a clínicas que pagan, presentar información no
-              verificada como confirmada ni comprometer la privacidad del
-              paciente.
+              Cláusula sombra: el pago nunca influye en el orden de comparación
+              ni convierte información no verificada en confirmada. Una
+              coincidencia de preferencias no garantiza calidad clínica ni
+              una cita confirmada. La privacidad del paciente tampoco se
+              negocia.
             </p>
           </section>
         </div>

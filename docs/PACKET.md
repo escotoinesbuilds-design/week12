@@ -1,3 +1,66 @@
+# RutaSalud — Week 17 Business Bending Addendum
+
+This addendum records the approved Week 17 Brief and Blueprint in the existing packet. It preserves prior weekly evidence and distinguishes current capabilities, proposals, and unresolved evidence. The website integration makes the official opt-in form discoverable; no new participant testing, form submissions, or registrations are claimed.
+
+## Positioning, verification, and business model
+
+- **Core positioning:** RutaSalud provides explainable doctor matching to reduce uncertainty about which doctors fit a patient's stated preferences. Reduced search time and real-world effectiveness remain unproven.
+- **Technical direction — proposed, not implemented:** Prioritize hybrid verification. Clinics provide updates; AI flags information that appears outdated or inconsistent; a human or authoritative source confirms disputed information. An AI flag is not verification, and clinic-submitted information is not confirmed merely because it was submitted.
+- **Business model:** Patient access remains free. Small clinics are the initial proposed paying audience. The Week 17 Blueprint identifies proposed Starter at $699 MXN/month and Advanced at $1,299 MXN/month. These are commercial hypotheses, not validated revenue or willingness to pay.
+- **Current pricing-code boundary:** The calculator labels its $699 clinic tier “Clinic Starter” and its $1,299 tier “Clinic Advanced,” and also includes an Individual Essentials $499 tier.
+- **Official opt-in channel:** The `/launch#participacion` section links to the [RutaSalud interest form](https://docs.google.com/forms/d/e/1FAIpQLSe3SR5IYpeu3amhz7rWwOK4-Aju2pKiN46SEqfgamGZCEkHAQ/viewform?usp=sharing&ouid=102680076649135109838). A browser check on December 2, 2026 opened the Google Forms page titled “RutaSalud”; no fields were completed or submitted. Participation is voluntary; users are instructed not to submit medical or sensitive personal information. The external form asks for an email address and participant type, and asks whether the respondent wants updates; review its questions before submitting. Opening the form alone does not register interest; the user must complete and submit it. No new registrations are claimed, and the website adds no site-side data collection. The form's data handling and retention have not been independently reviewed here.
+- **Shadow clause:** Payment must never influence comparison rankings or cause unverified information to be presented as confirmed. A preference match is not a guarantee of clinical quality or a confirmed appointment.
+
+## V2 roadmap — proposed builds, not completed features
+
+| Proposed build | User need/evidence basis | Boundary |
+|---|---|---|
+| 1. Hybrid verification of credentials, prices, and appointment availability, with source and last-update information. | People asked for current price information, credentials, and appointment details; the existing evidence also records uncertainty about verification. | Clinic updates may be flagged for review; disputed facts require human or authoritative-source confirmation. No such workflow is currently claimed. |
+| 2. Improved preference matching and confirmed appointment availability. | Existing reports describe irrelevant results and uncertainty about what happens after choosing a doctor. | Matching remains explainable and patient-led. Availability must have a reliable source and must not imply a booking unless one actually exists. |
+| 3. Verified patient reviews linked to evidence of attendance. | Existing feedback emphasizes trust and transparency. | Proposed only. Attendance evidence, review integrity, privacy, moderation, and dispute handling need a responsible design before implementation. |
+
+These are roadmap proposals, not available capabilities or validated solutions.
+
+## Next test — planned, not executed
+
+Determine whether ten small Mexican clinics can maintain accurate credentials, prices, and availability using the proposed hybrid-verification approach. Evaluate the burden and cost of obtaining and confirming information separately from willingness to pay. Do not infer price acceptance from participation, positive feedback, or use of a simulator. No clinic test, cost result, or willingness-to-pay result is recorded yet.
+
+## Creative-process transfer — clinic administrators
+
+This is one **untested and undistributed** messaging example, not a new campaign or a claim about a working clinic tool.
+
+**Short example:** “Mantén al día la información de tu clínica para que los pacientes comparen opciones con más claridad. RutaSalud señalaría datos pendientes para revisión; solo una persona o fuente autorizada confirmaría información disputada. Tu suscripción no cambia el orden de los resultados.”
+
+- **Reused:** RutaSalud's existing visual identity, plain-language tone, clear evidence labels, and distinction between confirmed, pending, and simulated information.
+- **Changed:** The patient-facing message about finding a suitable doctor becomes a clinic-administrator message about maintaining accurate information and helping compatible patients discover options.
+- **Human judgment required:** Decide whether a source is authoritative, resolve conflicting data, approve claims about clinic visibility, and ensure the message does not imply that payment improves ranking or confirms data. AI flags alone cannot make these decisions.
+
+The wording is a concept only; it has not been tested with clinic administrators or distributed.
+
+## 10:1 improvement memo — provisional evidence note
+
+The existing real-user evidence identifies friction around alternatives, the next step, and narrowing results. The Week 13 testing record describes a “10:1 improvement” as an unvalidated aspiration; it supplies no operational definition, baseline, timed measure, or observed 10×/10:1 outcome. Existing comparison and specialty changes demonstrate implementation only, not a measured reduction in search time or real-world effectiveness. Therefore, RutaSalud must not claim a 10:1 improvement.
+
+The repository's [Week 13 Business Bending packet](./WEEK13_PACKET.md) and [real-user evidence](./REAL_USER_TESTING.md) do not establish a required course format for a 10:1 memo. This note preserves the available evidence but is not represented as a course-format-compliant memo; obtain the course template or rubric before treating it as final.
+
+## Cumulative user evidence — conservative accounting
+
+- **Week 13:** The Week 17 Brief reports five real-user sessions. The existing [Week 13 real-user record](./REAL_USER_TESTING.md) lists six people and three explicitly identified strangers. It describes one returning participant as the same participant, not a new person. The materials do not include session-level identifiers or records that reconcile “five sessions” with “six people”; retain both source-reported figures and do not assert a deduplicated cumulative total.
+- **Week 15 outreach and responses:** The owner reports outreach to five participants and sharing campaign materials. The record says five anonymous participants self-reported task completion and hypothetical click intent. A dated screenshot supports the content of one message only, not delivery, visits, or clicks. The five cannot be reliably deduplicated against Week 13 participants.
+- **Observed versus reported use:** The repository contains no direct observation notes or session-level records sufficient to claim independently observed human task outcomes. Participant-reported use and completion remain self-reports. The returning Week 13 participant is repeat-use evidence as reported, not an additional distinct tester or verified retention.
+- **Synthetic work:** Persona exercises and Week 16 browser checks are synthetic/mechanical evidence, not real users, and are excluded from tester counts.
+- **Willingness to pay:** No price-specific commitment, payment, or verified willingness-to-pay evidence is recorded. Stated click intent is not willingness to pay.
+
+Do not add the Week 13 and Week 15 totals or reconstruct missing identities from memory. Any later count should state its source, whether it counts people or sessions, and unresolved overlap.
+
+## Week 16 release record and security boundary
+
+Week 16 changes were committed and pushed to `main` as **`d2d823f`**. The existing packet records the Week 16 mechanical checks; it does not contain independent evidence that this commit completed a Vercel deployment. Deployment status remains **unverified here** and must not be inferred from the push.
+
+The existing safeguards remain the demonstrated boundary: non-medical comparison preferences are held in page state and validated; the public provider source is read-only under the documented Supabase RLS policy; and local demonstration profiles are labeled synthetic/fictitious. The `/pricing` simulator stores hypothetical assumptions and a free-text scenario name in browser `localStorage`, without account isolation; do not enter personal, patient, or clinical information. Production security has not been fully validated.
+
+Clinic updates, AI flagging, human/authoritative confirmation, verified reviews, confirmed availability, and any associated dashboard or capture workflow remain proposals, not current security capabilities.
+
 # RutaSalud — Week 16 Reliability & Trust Packet
 
 **Objective:** Reduce reliability failures that could mislead patients or undermine trust in the existing RutaSalud experience. This packet records expected and observed check results separately; it does not claim real-user validation or production security certification.

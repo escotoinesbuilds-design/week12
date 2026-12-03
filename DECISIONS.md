@@ -2,7 +2,7 @@
 
 ## Week 16 reliability and trust decisions
 
-- **Scope:** Week 16 reliability work remains failure prevention, not product-feature development. After the documentation-only check, the user requested a static five-section `/about` defense deck and navigation link; those are the only application changes. Preserve prior evidence, commit history, and deployment; record actual release identifiers after push and deployment verification.
+- **Scope:** Week 16 reliability work remains failure prevention, not product-feature development. After the documentation-only check, the user requested a static five-section `/about` defense deck and navigation link; those are the only application changes. Preserve prior evidence and commit history. The Week 17 packet records release commit `d2d823f`; Vercel deployment status remains unverified in this documentation.
 - **Problem and user:** Focus on Spanish-speaking adult patients in Mexico City (or caregivers) comparing non-emergency care options with non-medical preferences. They need comprehensible comparison evidence and next steps without false confidence about provider facts or appointments.
 - **Success:** The three Week 16 checks were executed and recorded in [docs/PACKET.md](./docs/PACKET.md) and [docs/WEEK15_TEST_LOG.md](./docs/WEEK15_TEST_LOG.md). The comparison completed with one match and three alternatives; the creative claim was rejected and not published; tested mobile widths had no horizontal overflow and the comparison/results were reachable. The requested `/about` defense deck is built, linked from the existing navigation, and browser-checked at mobile and desktop widths. No physical-device or screen-reader evaluation is claimed.
 - **Implementation inspection:** The comparison route is `/` in `src/app/page.tsx`, with provider data from `/api/providers` in `src/app/api/providers/route.ts`. Existing routes include `/launch` and `/pricing`. Initial inspection found no `/about`; the requested route now exists at `src/app/about/page.tsx`.
@@ -16,7 +16,7 @@
 
 ## Week 16 next action
 
-The three checks defined in [docs/PACKET.md](./docs/PACKET.md) and the `/about` route verification are complete for the tested local production build; no consequential mobile-header failure was reproduced and no header styling correction was made. Do not publish the rejected claim. Next, consider a manual test on a physical phone and with assistive technology; keep clinic-pricing scenario storage strictly non-personal unless appropriate access controls are separately approved. Reassess the commercial hypothesis only after reliability remains acceptable. No new user, commit, or deployment is claimed.
+The three checks defined in [docs/PACKET.md](./docs/PACKET.md) and the `/about` route verification are complete for the tested local production build; no consequential mobile-header failure was reproduced and no header styling correction was made. Do not publish the rejected claim. Next, consider a manual test on a physical phone and with assistive technology; keep clinic-pricing scenario storage strictly non-personal unless appropriate access controls are separately approved. Reassess the commercial hypothesis only after reliability remains acceptable. No new user is claimed. Release commit `d2d823f` was pushed to `main`; Vercel deployment was not independently verified in this record.
 
 ## Week 15 launch implementation and security patch
 

@@ -268,6 +268,31 @@
   line-height: 1.5;
 }
 
+.roadmap {
+  margin-top: 18px;
+  border: 1px solid #d3dee8;
+  border-radius: 12px;
+  background: #f9fbfd;
+  padding: 16px 18px;
+}
+
+.roadmap h3 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.roadmap ol {
+  margin: 10px 0 0;
+  padding-left: 22px;
+  color: #334b66;
+  line-height: 1.55;
+}
+
+.roadmap li + li {
+  margin-top: 8px;
+}
+
 @media (max-width: 620px) {
   .main {
     padding-top: 30px;

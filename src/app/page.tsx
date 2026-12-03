@@ -2,6 +2,7 @@
 
 import { FormEvent, useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import SiteNavigation from "@/components/site-navigation";
 import {
   compareProviders,
   formatKm,
@@ -232,12 +233,7 @@ export default function Home() {
           </span>
           <span>RutaSalud</span>
         </Link>
-        <nav className="site-navigation" aria-label="Navegación principal">
-          <Link href="/launch">Conoce RutaSalud</Link>
-          <Link href="/pricing">Precios para clínicas</Link>
-          <Link href="/about">Sobre RutaSalud</Link>
-          <span className="header-note">Comparación transparente</span>
-        </nav>
+        <SiteNavigation />
       </header>
 
       <main className="main-content mx-auto">
